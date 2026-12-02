@@ -28,10 +28,10 @@ xmin, ymin, xmax, ymax: 11.56, -0.25, 11.66, -0.14
 ## Goals
 
 ## Datasets
-Sentinel-1 backscatter
-Sentinel-2 spectral bands
-BIOMASS ground notched backscatter
-GEDI L2B canopy cover profile
+* Sentinel-1 backscatter
+* Sentinel-2 spectral bands
+* BIOMASS ground notched backscatter
+* GEDI L2B canopy cover profile
 
 ## Workflow/Roadmap
 
