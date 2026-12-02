@@ -14,6 +14,8 @@ GEDI FOREST Project
 | Participant 3       |  |
 
 
+## Study site (bounding box, EPSG4326)
+xmin, ymin, xmax, ymax: 11.56, -0.25, 11.66, -0.14
 
 ## Planning
 
