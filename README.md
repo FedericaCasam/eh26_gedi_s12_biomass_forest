@@ -7,7 +7,10 @@ Estimate forest canopy cover profile using GEDI, Sentinel-1/2 and BIOMASS
 ## Collaborators
 Xiao Liu, Na Chen, Federica Casamento, Geraint Cooksley, Breno Domingos
 
-## Study site (bounding box, EPSG4326)
+## Study site
+Lopé, Gabon
+
+## Bounding box (EPSG4326)
 xmin, ymin, xmax, ymax: 11.56, -0.25, 11.66, -0.14
 
 ## Datasets
