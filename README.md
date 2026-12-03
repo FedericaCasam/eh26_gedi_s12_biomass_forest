@@ -19,6 +19,3 @@ xmin, ymin, xmax, ymax: 11.56, -0.25, 11.66, -0.14
 * BIOMASS ground notched backscatter
 * GEDI L2B canopy cover profile
 
-## References
-Seo, Eugene, et al. "Beyond RMSE: The GEDI imputed waveform product minimizes artificial homogeneity evident in existing global forest height maps." Remote Sensing of Environment 345 (2026): 115591.
-
